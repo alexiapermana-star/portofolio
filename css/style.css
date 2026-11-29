@@ -249,5 +249,31 @@ footer a {
     }
 }
 
+/* Tantangan: menu ponsel buka-tutup dengan details */
+.menu-laptop {
+ display: none;
+}
+.menu-ponsel summary {
+ padding: 0.5rem 0.75rem;
+ border: 1px solid #FFFFFF;
+ border-radius: 6px;
+ font-weight: 600;
+ cursor: pointer;
+}
+.menu-ponsel ul {
+ flex-direction: column;
+ margin-top: 0.5rem;
+}
+
+@media (min-width: 768px) {
+ .menu-laptop {
+ display: block;
+ }
+ .menu-ponsel {
+ display: none;
+ }
+ /* aturan .hero dan .kartu tetap seperti sebelumnya */
+}
+
 
 
