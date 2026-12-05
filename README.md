@@ -16,5 +16,5 @@ jadwal belajar
 - Git dan GitHub
 - VS Code dan Live Server
 ## Tautan
-- Website: menyusul setelah *deploy* ke Vercel
+- Website: https://portofolio-alexia-permana.vercel.app
 - Dibuat oleh: Alexia Xaviera Zia Permana , SMK NEGERI 2 SINGOSARI
